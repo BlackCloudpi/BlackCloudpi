@@ -8,6 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-blackcloudpi.github.io-0b1120?style=flat-square&logo=githubpages&logoColor=white)](https://blackcloudpi.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shaishab%20Abedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaishab-abedin-992236265)
+[![Facebook](https://img.shields.io/badge/Facebook-Shaishab%20Abedin-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/share/1EXxf72Q9x/)
 [![Email](https://img.shields.io/badge/Email-abedinshaishab%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abedinshaishab@gmail.com)
 [![Location](https://img.shields.io/badge/Based%20in-Bangladesh-1e3aa8?style=flat-square)](#)
 [![Open to Work](https://img.shields.io/badge/Status-Open%20to%20International%20IT%20Roles-16a34a?style=flat-square)](#)
@@ -64,4 +65,5 @@
 
 - **Portfolio:** [blackcloudpi.github.io](https://blackcloudpi.github.io)
 - **LinkedIn:** [linkedin.com/in/shaishab-abedin-992236265](https://www.linkedin.com/in/shaishab-abedin-992236265)
+- **Facebook:** [facebook.com/share/1EXxf72Q9x](https://www.facebook.com/share/1EXxf72Q9x/)
 - **Email:** [abedinshaishab@gmail.com](mailto:abedinshaishab@gmail.com)
